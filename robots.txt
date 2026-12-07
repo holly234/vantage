@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vantage-olamide-s-projects4.vercel.app/sitemap.xml
